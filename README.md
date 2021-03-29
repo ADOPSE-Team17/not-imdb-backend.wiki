@@ -10,7 +10,8 @@
 1. [Πληροφορίες σχετικά με την ομάδα](/team-information.md)
    1. [Ρόλοι](/team-information.md#roles)
    2. [Σημειώσεις συναντήσεων](/team-information.md#meeting-notes)
-2. [Functional requirements](/functional-requirements.md)
+2. [Λειτουργικές απαιτήσεις](/functional-requirements.md)
+3. [Διαγράμματα DB & ER](/diagrams/README.md)
 
 
 
