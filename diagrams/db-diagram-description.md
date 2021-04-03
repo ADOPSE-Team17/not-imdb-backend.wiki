@@ -1,26 +1,26 @@
-# Κώδικας περιγραφής του διαγράμματος βάσης δεδομένων
-
-```mysql-like
 //// -- LEVEL 1
 //// -- Tables regarding the movies
 
-Table UserAccount as UA {
+Table Account as A {
   id int [pk, increment]
   email varchar
-}
-
-Table LocalUserAccount as LUA {
-  accountId int [ref: > UserAccount.id]
+  additionalType varchar
   password varchar
 }
 
+Table UserAccount as UA {
+  userId int [ref: > User.id]
+  accountId int [ref: > Account.id]
+}
+
+
 Table Person as P {
   id int [pk, increment]
-  additionalName varchar
-  address varchar
-  birthDate varchar
   familyName varchar
   givenName varchar
+  additionalName varchar
+  address varchar
+  birthDate date
   gender varchar
   description text
   image varchar
@@ -29,10 +29,12 @@ Table Person as P {
 
 Table User as U {
   id int [pk, increment]
-  accountId int [ref: > UserAccount.id]
   personId int [ref: > Person.id]
   username varchar
   isAdmin boolean
+  isActive boolean
+  isDisabled boolean
+  isDeleted boolean
 }
 
 
@@ -52,6 +54,7 @@ Table Director as D {
 Table Movie as M {
   id int [pk, increment]
   isPartOf int [ref: > Movie.id]
+  additionalType varchar
   headline varchar
   alternativeHeadlne varchar
   trailerURL varchar
@@ -62,7 +65,7 @@ Table Movie as M {
   duration int
   datePublished date
   locationCreated varchar
-  contentRating double
+  contentRating varchar
   copyrightHolder varchar
   copyrightYear varchar
   creator varchar
@@ -98,8 +101,8 @@ Table UserComment as UC {
   creator int [ref: > User.id]
   about int [ref: > Movie.id]
   commentText Text
-  createdAt date
-  updatedAt date
+  dateCreated date
+  dateModified date
 }
 
 Table MovieList as ML {
@@ -108,12 +111,15 @@ Table MovieList as ML {
   itemListOrder varchar
   numberOfItems int
   alternateName varchar
+  additionalType varchar
+  headline varchar
   description text
 }
 
 Table MovieListItem as MLI {
   parentList int [ref: > MovieList.id]
   item int [ref: > Movie.id]
+  order int
 }
 
 
@@ -150,7 +156,7 @@ Table Event as E {
   headline varchar
   alternativeHeadlne varchar
   description varchar
-  iamge varchar
+  image varchar
   url varchar
   organizer varchar
   doorTime date
@@ -160,7 +166,7 @@ Table Event as E {
   eventAttendanceMode varchar
   eventStatus varchar
   inLanguage varchar
-  isAccessibleForFree varchar
+  isAccessibleForFree boolean
   location varchar
   maximumAttendeeCapacity int
 }
@@ -178,8 +184,7 @@ Table Product as P {
   url varchar
 }
 
-Table ProductRelationtoMovie as PRTM {
+Table ProductRelationToMovie as PRTM {
   productId int [ref: > Product.id]
   movieId int [ref: > Movie.id]
 }
-```
