@@ -16,4 +16,6 @@
 ## Κατάλογος
 1. [DB diagram](/diagrams/not-imdb-db-diagram.pdf)
 2. [ER diagram](/diagrams/not-imdb-er-diagram.png)
-3. [κώδικας περιγραφής διαγράμματος βάσης](/diagrams/db-diagram-description.md)
+3. [Περιγραφή της βάσης](/diagrams/db-description.md)
+4. [κώδικας περιγραφής διαγράμματος βάσης](/diagrams/db-diagram-description.md)
+   
