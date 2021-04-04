@@ -1,6 +1,6 @@
 # ΑΔΟΠΣΕ - Ομάδα 17
 
-You can find an english version of the text at the end of the document
+You can find note for non-greek speakers at the end of the document
 
 Αυτό το repository έχει δημιουργηθεί για τις ανάγκες μαθήματος του Διεθνούς
 Πανεπιστημίου Ελλάδος. Ο κώδικας που υπάρχει σε αυτόν τον οργανισμό γράφεται
