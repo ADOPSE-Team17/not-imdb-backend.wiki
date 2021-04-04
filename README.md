@@ -1,6 +1,6 @@
 # ΑΔΟΠΣΕ - Ομάδα 17
 
-You can find note for non-greek speakers at the end of the document
+You can find note for non-greek speakers at the [end of the document](#note-for-non-greek-speakers)
 
 Αυτό το repository έχει δημιουργηθεί για τις ανάγκες μαθήματος του Διεθνούς
 Πανεπιστημίου Ελλάδος. Ο κώδικας που υπάρχει σε αυτόν τον οργανισμό γράφεται
@@ -19,7 +19,7 @@ You can find note for non-greek speakers at the end of the document
    4. [κώδικας περιγραφής διαγράμματος βάσης](/diagrams/db-diagram-description.md)
 4. [Τεκμηρίωση API endpoints](/api-endpoints.md)
 
-## English version
+## Note for non-greek speakers
 
 This repository was created for the needs of a university course. The code found
 in this repository or repositories in the same organization is being written for
