@@ -13,6 +13,11 @@ You can find an english version of the text at the end of the document
    2. [Σημειώσεις συναντήσεων](/team-information.md#meeting-notes)
 2. [Λειτουργικές απαιτήσεις](/functional-requirements.md)
 3. [Διαγράμματα DB & ER](/diagrams/README.md)
+   1. [DB diagram](/diagrams/not-imdb-db-diagram.pdf)
+   2. [ER diagram](/diagrams/not-imdb-er-diagram.png)
+   3. [Περιγραφή της βάσης](/diagrams/db-description.md)
+   4. [κώδικας περιγραφής διαγράμματος βάσης](/diagrams/db-diagram-description.md)
+4. [Τεκμηρίωση API endpoints](/api-endpoints.md)
 
 ## English version
 
