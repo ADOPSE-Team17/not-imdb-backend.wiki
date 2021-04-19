@@ -1,1 +1,1 @@
-Welcome to the not-imdb-backend wiki!
+[Functional requirements](https://docs.google.com/spreadsheets/d/1UN0weLyXyTnHQSolyAKZCP5zwsJajFQsJucGCeBUxts/edit?usp=sharing)
