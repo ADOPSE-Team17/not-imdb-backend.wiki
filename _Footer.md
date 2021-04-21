@@ -1,0 +1,11 @@
+## Index
+- [NotIMDB backend](#notimdb-backend)
+  - [Index](#index)
+  - [Development](#development)
+    - [Visual stusio](#visual-studio)
+    - [Dotnet core](#dotnet-core)
+      - [First time run](#first-time-run)
+      - [Actions for updating the project](#actions-for-updating-the-project)
+      - [Actions for saving changes to the db schema](#actions-for-saving-changes-to-the-db-schema)
+      - [Install a new package](#install-a-new-package)
+    - [Front end](#frontend-dev)
