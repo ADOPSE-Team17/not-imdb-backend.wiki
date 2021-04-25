@@ -8,7 +8,7 @@ You can find note for non-greek speakers at the [end of the document](#note-for-
 
 ## Κατάλογος
 
-1. [Πληροφορίες σχετικά με την ομάδα](wiki/team-information.md)
+1. [Πληροφορίες σχετικά με την ομάδα](team-information)
    1. [Ρόλοι](/team-information.md#roles)
    2. [Σημειώσεις συναντήσεων](/team-information.md#meeting-notes)
 2. [Λειτουργικές απαιτήσεις](/functional-requirements.md)
