@@ -12,13 +12,21 @@
 
 ## Συναντήσεις
 
-### Meeting 4 - Pending date
+### Meeting 5 - 2021-04-30
+
+Agenda:
+1. Standup
+2. 
+
+### Meeting 4 - 2021-04-23
 
 Agenda:
 
-1. Να οριστεί τακτική ημέρα
-
-2.
+1. Standup
+2. Set standard meeting date
+   1. Fridays at 16:00
+3. Debug migrations when using postgres
+   1. Recreate the migrations after the MVP is ready
 
 ### Meeting 3 - 2021-03-28
 
