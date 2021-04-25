@@ -1,3 +1,4 @@
+```
 //// -- LEVEL 1
 //// -- Tables regarding the movies
 
@@ -188,3 +189,4 @@ Table ProductRelationToMovie as PRTM {
   productId int [ref: > Product.id]
   movieId int [ref: > Movie.id]
 }
+```
