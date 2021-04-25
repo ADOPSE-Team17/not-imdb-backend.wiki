@@ -22,6 +22,7 @@ You can find note for non-greek speakers at the [end of the document](#note-for-
    3. [Περιγραφή της βάσης](db-description)
    4. [κώδικας περιγραφής διαγράμματος βάσης](db-diagram-description)
 4. [Τεκμηρίωση API endpoints](api-endpoints)
+5. [Backlog](https://github.com/ADOPSE-Team17/not-imdb-backend/projects/2?fullscreen=true)
 
 ## Note for non-greek speakers
 
