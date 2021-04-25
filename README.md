@@ -9,16 +9,15 @@ You can find note for non-greek speakers at the [end of the document](#note-for-
 ## Κατάλογος
 
 1. [Πληροφορίες σχετικά με την ομάδα](team-information)
-   1. [Ρόλοι](/team-information.md#roles)
-   2. [Σημειώσεις συναντήσεων](/team-information.md#meeting-notes)
-2. [Λειτουργικές απαιτήσεις](/functional-requirements.md)
-3. [Λειτουργικές απαιτήσεις google sheets xls](https://docs.google.com/spreadsheets/d/1UN0weLyXyTnHQSolyAKZCP5zwsJajFQsJucGCeBUxts/edit?usp=sharing)
-4. [Διαγράμματα DB & ER](/diagrams/README.md)
-   1. [DB diagram](/diagrams/not-imdb-db-diagram.pdf)
-   2. [ER diagram](/diagrams/not-imdb-er-diagram.png)
-   3. [Περιγραφή της βάσης](/diagrams/db-description.md)
-   4. [κώδικας περιγραφής διαγράμματος βάσης](/diagrams/db-diagram-description.md)
-5. [Τεκμηρίωση API endpoints](/api-endpoints.md)
+   1. [Ρόλοι](team-information.md#roles)
+   2. [Σημειώσεις συναντήσεων](team-information.md#meeting-notes)
+2. [Λειτουργικές απαιτήσεις google sheets xls](https://docs.google.com/spreadsheets/d/1UN0weLyXyTnHQSolyAKZCP5zwsJajFQsJucGCeBUxts/edit?usp=sharing)
+3. [Διαγράμματα DB & ER](diagrams/README.md)
+   1. [DB diagram](diagrams/not-imdb-db-diagram.pdf)
+   2. [ER diagram](diagrams/not-imdb-er-diagram.png)
+   3. [Περιγραφή της βάσης](diagrams/db-description.md)
+   4. [κώδικας περιγραφής διαγράμματος βάσης](diagrams/db-diagram-description.md)
+4. [Τεκμηρίωση API endpoints](api-endpoints.md)
 
 ## Note for non-greek speakers
 
