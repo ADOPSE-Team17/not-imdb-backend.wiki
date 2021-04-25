@@ -1,3 +1,6 @@
+We used [https://dbdiagram.io](https://dbdiagram.io) for generating the database datagram
+
+
 ```
 //// -- LEVEL 1
 //// -- Tables regarding the movies
